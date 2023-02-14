@@ -70,7 +70,7 @@ PRODUCT_PACKAGES_DEBUG += l2test_ertm
 PRODUCT_PACKAGES_DEBUG += rfc
 
 ifneq ($(TARGET_HAS_LOW_RAM), true)
-PRODUCT_PACKAGES_DEBUG += BTTestApp
+#PRODUCT_PACKAGES_DEBUG += BTTestApp
 endif #TARGET_HAS_LOW_RAM
 
 else
@@ -93,7 +93,7 @@ PRODUCT_PACKAGES += libqcomfm_jni
 PRODUCT_PACKAGES += libfmjni
 PRODUCT_PACKAGES += fm_helium
 PRODUCT_PACKAGES += libfm-hci
-PRODUCT_PACKAGES += FM2
+#PRODUCT_PACKAGES += FM2
 PRODUCT_PACKAGES += qcom.fmradio
 PRODUCT_BOOT_JARS += qcom.fmradio
 PRODUCT_PACKAGES += vendor.qti.hardware.fm@1.0
