@@ -89,7 +89,7 @@ endif #BOARD_HAVE_BLUETOOTH_QCOM
 #FM
 ifeq ($(BOARD_HAVE_QCOM_FM), true)
 ifeq ($(TARGET_FWK_SUPPORTS_FULL_VALUEADDS), true)
-PRODUCT_PACKAGES += libqcomfm_jni
+#PRODUCT_PACKAGES += libqcomfm_jni
 PRODUCT_PACKAGES += libfmjni
 PRODUCT_PACKAGES += fm_helium
 PRODUCT_PACKAGES += libfm-hci
